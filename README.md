@@ -109,6 +109,3 @@ Jika Anda ingin berkontribusi pada proyek ini:
 ## Lisensi
 
 MIT License © 2025 [reza,danil,mulky]
-
-
-Apakah mau saya buat versi itu juga?
